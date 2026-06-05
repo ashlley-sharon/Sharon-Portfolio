@@ -1,0 +1,34 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background: rgb(243, 8,192)
+    
+}
+
+header {
+    background: rgb(243, 8, 192);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: black;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+}
+image {
+    margin: 10px;
+    height: 10px;
+    background-color: black;
+}
